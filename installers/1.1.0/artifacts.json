@@ -1,0 +1,22 @@
+[
+  {
+    "filename": "QAICK-Desktop-1.1.0-Linux-x64.AppImage",
+    "bytes": 137047557,
+    "sha256": "723e535ded2800c47f168a688a4768149f261e17642c1ae1e7333d042dcb1bb4"
+  },
+  {
+    "filename": "qaick-desktop_1.1.0_amd64.deb",
+    "bytes": 108257116,
+    "sha256": "befd0c86cf790c75d37318c6c59f7762ab410d7004ea5851eae635fe1e5ce103"
+  },
+  {
+    "filename": "QAICK-Desktop-1.1.0-Windows-x64-Setup.exe",
+    "bytes": 122358206,
+    "sha256": "7775c744deea096524135fdbbbeed933decdec4736a0e12cc20d581c1536fd59"
+  },
+  {
+    "filename": "QAICK-Desktop-1.1.0-macOS-arm64.dmg",
+    "bytes": 141454875,
+    "sha256": "f61cf611d521ecc683127d0b86cba7cb100522accf3e18b3c6e153c1f7b724b8"
+  }
+]
