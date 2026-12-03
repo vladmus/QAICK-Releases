@@ -1,6 +1,8 @@
 # QAICK Desktop — Security & Privacy
 
-**Version `1.0.4` · November 25, 2026**
+**Desktop release `1.1.1` · Document updated December 3, 2026**
+
+This document accompanies Desktop 1.1.1. The verification findings below retain their original versions, dates and scope; the version-only 1.1.1 release does not represent a new security assessment.
 
 QAICK Desktop combines Studio, Runner and Mock Server in one local application for authoring API workflows, executing them and inspecting recorded evidence.
 
