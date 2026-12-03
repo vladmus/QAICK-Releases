@@ -4,3 +4,11 @@ installers/**/*.deb
 installers/**/*.exe
 installers/**/*.dmg
 node_modules/
+
+# Distribution repository only; internal tooling is maintained privately.
+/scripts/
+/local-packages/
+/package.json
+/package-lock.json
+/AGENTS.md
+/.idea/
