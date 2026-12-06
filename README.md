@@ -2,13 +2,13 @@
 
 Official distribution repository for **QAICK Desktop**, a freeware API automation application by Zerohead One Inc.
 
-**QAICK Desktop 1.1.2** brings Studio, Runner and Mock Server together in one application. The verified installer checksums are preserved in [installers/1.1.2](installers/1.1.2/).
+**QAICK Desktop 1.1.3** brings Studio, Runner and Mock Server together in one application. The verified installer checksums are preserved in [installers/1.1.3](installers/1.1.3/).
 
-Download the official [v1.1.2 GitHub release](https://github.com/vladmus/QAICK-Releases/releases/tag/v1.1.2).
+Download the official [v1.1.3 GitHub release](https://github.com/vladmus/QAICK-Releases/releases/tag/v1.1.3).
 
-## Desktop 1.1.2
+## Desktop 1.1.3
 
-Simplified API library import source/dependency controls in Studio 0.13.4. Other component versions and existing extraction/import behavior are unchanged. See [1.1.2 release notes](installers/1.1.2/RELEASE-NOTES.md).
+Refined startup splash, improved graphical Operation completion and preserved bindings when converting steps to an Operation. Mock Server 0.8.8 preserves and restores recorded HTTP/HTTPS rule protocols. See [1.1.3 release notes](installers/1.1.3/RELEASE-NOTES.md).
 
 ## Earlier 1.0.4 changes
 
@@ -26,16 +26,16 @@ QAICK provides **API workflow automation and execution evidence**. Execution out
 
 ## Downloads
 
-The verified Desktop **1.1.2** installer filenames are listed below. Installer binaries are kept outside Git history for distribution through [GitHub Releases](https://github.com/vladmus/QAICK-Releases/releases). The official 1.1.2 download assets are publicly available in the [v1.1.2 release](https://github.com/vladmus/QAICK-Releases/releases/tag/v1.1.2).
+The verified Desktop **1.1.3** installer filenames are listed below. Installer binaries are kept outside Git history for distribution through [GitHub Releases](https://github.com/vladmus/QAICK-Releases/releases). The official 1.1.3 download assets are publicly available in the [v1.1.3 release](https://github.com/vladmus/QAICK-Releases/releases/tag/v1.1.3).
 
 | Operating system | Installer |
 | --- | --- |
-| macOS 13+ on Apple Silicon | `QAICK-Desktop-1.1.2-macOS-arm64.dmg` |
-| Windows x64 | `QAICK-Desktop-1.1.2-Windows-x64-Setup.exe` |
-| Linux x64 — AppImage | `QAICK-Desktop-1.1.2-Linux-x64.AppImage` |
-| Linux x64 — Debian package | `qaick-desktop_1.1.2_amd64.deb` |
+| macOS 13+ on Apple Silicon | `QAICK-Desktop-1.1.3-macOS-arm64.dmg` |
+| Windows x64 | `QAICK-Desktop-1.1.3-Windows-x64-Setup.exe` |
+| Linux x64 — AppImage | `QAICK-Desktop-1.1.3-Linux-x64.AppImage` |
+| Linux x64 — Debian package | `qaick-desktop_1.1.3_amd64.deb` |
 
-Check the installer against [1.1.2 SHA256SUMS](installers/1.1.2/SHA256SUMS) before installation. Save your work and close QAICK before replacing an installation.
+Check the installer against [1.1.3 SHA256SUMS](installers/1.1.3/SHA256SUMS) before installation. Save your work and close QAICK before replacing an installation.
 
 The macOS build is not Developer ID notarized and the Windows build is unsigned. macOS Gatekeeper and Windows SmartScreen may require a user-initiated exception. Do not disable operating-system security protections globally. Linux AppImage extract-and-run has been verified; FUSE/double-click launch has not.
 
@@ -49,13 +49,13 @@ QAICK Desktop is **proprietary freeware**. Personal, educational and commercial 
 
 ## Security and privacy
 
-Read the [Desktop 1.0.1 Security & Privacy report](SECURITY-AND-PRIVACY.md) for the existing 1.0.1 assessment, independently verified dictionary-download correction, IPv6 investigation and exact verification scope. It is not a separate security assessment of 1.0.4.
+Read the [Security & Privacy disclosure](SECURITY-AND-PRIVACY.md) for the existing assessments, dictionary-download correction, IPv6 investigation and exact verification scope. These historical findings are not a new security assessment of 1.1.3.
 
 Recording and execution evidence can contain credentials and sensitive request/response values. Review collections, Projects and exported results before sharing them.
 
 ## Release status
 
-All four Desktop 1.1.2 installers passed the mandatory production-protection gate. Verify downloaded installers against the published SHA-256 checksums. The release preserves application data identity. Diagnostic packages, traces and AI Agent integration are excluded.
+All four Desktop 1.1.3 installers passed the mandatory production-protection gate. Verify downloaded installers against the published SHA-256 checksums. The release preserves application data identity. Diagnostic packages, traces and AI Agent integration are excluded.
 
 This repository tracks release documents and checksums, **not** installer binaries or QAICK's private product source. Historical documents and checksums remain available; previous unprotected releases and installer downloads have been withdrawn.
 
@@ -67,4 +67,4 @@ Please use the product website at https://zerohead-one.com/ for contact and prod
 
 ## Production protection and verification
 
-Desktop 1.1.2 is publicly available. The release documents and [SHA256SUMS](installers/1.1.2/SHA256SUMS) identify the exact distributed installers. Mandatory artifact protection verification precedes publication. Future release publication continues to require OWNER authorization.
+Desktop 1.1.3 is publicly available. The release documents and [SHA256SUMS](installers/1.1.3/SHA256SUMS) identify the exact distributed installers. Mandatory artifact protection verification precedes publication. Future release publication continues to require OWNER authorization.

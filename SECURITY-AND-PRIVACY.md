@@ -1,8 +1,8 @@
 # QAICK Desktop — Security & Privacy
 
-**Desktop release `1.1.2` · Document updated December 3, 2026**
+**Desktop release `1.1.3` · Document updated December 6, 2026**
 
-This document accompanies Desktop 1.1.2. The verification findings below retain their original versions, dates and scope; the API import UX correction in 1.1.2 does not represent a new security assessment.
+This document accompanies Desktop 1.1.3. The verification findings below retain their original versions, dates and scope; the startup, Operation-authoring and Mock-rule corrections in 1.1.3 do not represent a new security assessment.
 
 QAICK Desktop combines Studio, Runner and Mock Server in one local application for authoring API workflows, executing them and inspecting recorded evidence.
 
@@ -45,7 +45,7 @@ This report covers QAICK Desktop. Hosted browser demos use browser storage and n
 
 ## Downloads and verification
 
-Download [QAICK Desktop 1.1.2](https://github.com/vladmus/QAICK-Releases/releases/tag/v1.1.2) and verify the installer against the accompanying [SHA256SUMS](https://github.com/vladmus/QAICK-Releases/releases/download/v1.1.2/SHA256SUMS). Installer checksums establish file identity, not a security verdict.
+Download [QAICK Desktop 1.1.3](https://github.com/vladmus/QAICK-Releases/releases/tag/v1.1.3) and verify the installer against the accompanying [SHA256SUMS](https://github.com/vladmus/QAICK-Releases/releases/download/v1.1.3/SHA256SUMS). Installer checksums establish file identity, not a security verdict.
 
 Windows installers are unsigned and macOS builds are ad-hoc signed, not notarized. Your operating system may display a publisher or security warning. Verify the download source and checksum; do not disable operating-system protections globally.
 
