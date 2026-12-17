@@ -1,6 +1,6 @@
 # QAICK Desktop — Security & Privacy
 
-**Desktop release `2.0.0` · Document updated December 6, 2026**
+**Desktop release `2.0.0` · Document updated December 17, 2026**
 
 This document accompanies Desktop 2.0.0. The verification findings below retain their original versions, dates and scope. They do not constitute a new security assessment of Desktop 2.0.0.
 
