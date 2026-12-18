@@ -1,6 +1,6 @@
 # QAICK Desktop — Credits
 
-**QAICK Desktop 2.0.0**
+**QAICK Desktop 2.0.1**
 
 Developed and distributed by **Zerohead One Inc.**
 
