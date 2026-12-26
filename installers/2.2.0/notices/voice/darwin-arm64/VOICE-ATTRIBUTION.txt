@@ -1,0 +1,5 @@
+QAICK English offline voice uses Kathleen Medium and Piper 1.9.0.
+Model attribution and corresponding Piper/eSpeak source are in notices/.
+Python and native dependency notices are included in python/ and site/.
+The Windows pack uses the host's Microsoft Visual C++ v14 x64 runtime.
+QAICK does not redistribute DLLs extracted from the Windows redist installer.

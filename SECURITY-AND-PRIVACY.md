@@ -1,10 +1,16 @@
 # QAICK Desktop — Security & Privacy
 
-**Desktop release `2.1.0` · Document updated December 18, 2026**
+**Desktop release `2.2.0` · Document updated December 25, 2026**
 
-This document accompanies Desktop 2.1.0. The verification findings below retain their original versions, dates and scope. They do not constitute a new security assessment of Desktop 2.1.0.
+This document accompanies Desktop 2.2.0. The verification findings below retain their original versions, dates and scope. They do not constitute a new security assessment of Desktop 2.2.0.
 
 QAICK Desktop combines Studio, Runner and Mock Server in one local application for authoring API workflows, executing them and inspecting recorded evidence.
+
+## Assistant processing and optional network requests
+
+Desktop Assistant inference runs locally using the configured model. Model setup can download weights from Hugging Face when you choose that option. In the hosted Web App, Send authorizes the filtered Assistant turn to go to the hosted service for inference. Keep secrets out of chat. The Web workspace uses browser-local storage and can be exported separately.
+
+Retrieving a GraphQL schema from an endpoint sends an introspection request with the current request headers after confirmation. Cancel sends no introspection request. Local schema import and manual editing are available.
 
 ## Data handling and intentional requests
 
@@ -45,7 +51,7 @@ This report covers QAICK Desktop. Hosted browser demos use browser storage and n
 
 ## Downloads and verification
 
-Download [QAICK Desktop 2.1.0](https://github.com/vladmus/QAICK-Releases/releases/tag/v2.1.0) and verify the installer against the accompanying [SHA256SUMS](https://github.com/vladmus/QAICK-Releases/releases/download/v2.1.0/SHA256SUMS). Installer checksums establish file identity, not a security verdict.
+Download [QAICK Desktop 2.2.0](https://github.com/vladmus/QAICK-Releases/releases/tag/v2.2.0) and verify the installer against the accompanying [SHA256SUMS](https://github.com/vladmus/QAICK-Releases/releases/download/v2.2.0/SHA256SUMS). Installer checksums establish file identity, not a security verdict.
 
 Windows installers are unsigned and macOS builds are ad-hoc signed, not notarized. Your operating system may display a publisher or security warning. Verify the download source and checksum; do not disable operating-system protections globally.
 

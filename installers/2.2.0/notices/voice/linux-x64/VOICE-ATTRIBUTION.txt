@@ -1,0 +1,8 @@
+Whisper base multilingual weights: OpenAI Whisper, MIT.
+Source and license: https://github.com/openai/whisper#license
+Converted GGML model ggml-base.bin from ggml-org whisper.cpp model distribution:
+https://huggingface.co/ggerganov/whisper.cpp/tree/5359861c739e955e79d9a303bcbc70fb988958b1
+
+whisper.cpp b5907, ggml-org, MIT.
+https://github.com/ggml-org/whisper.cpp/releases/tag/b5907
+The Mac arm64 CLI is our CPU-only cross-build of this tag; the Windows/Linux CLIs are the upstream release builds.
